@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Smart Parking System/1.0.0": {
+        "runtime": {
+          "Smart Parking System.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Smart Parking System/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

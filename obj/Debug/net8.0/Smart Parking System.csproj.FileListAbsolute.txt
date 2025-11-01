@@ -1,0 +1,14 @@
+Z:\DEPI\c#\Smart Parking System\bin\Debug\net8.0\Smart Parking System.exe
+Z:\DEPI\c#\Smart Parking System\bin\Debug\net8.0\Smart Parking System.deps.json
+Z:\DEPI\c#\Smart Parking System\bin\Debug\net8.0\Smart Parking System.runtimeconfig.json
+Z:\DEPI\c#\Smart Parking System\bin\Debug\net8.0\Smart Parking System.dll
+Z:\DEPI\c#\Smart Parking System\bin\Debug\net8.0\Smart Parking System.pdb
+Z:\DEPI\c#\Smart Parking System\obj\Debug\net8.0\Smart Parking System.GeneratedMSBuildEditorConfig.editorconfig
+Z:\DEPI\c#\Smart Parking System\obj\Debug\net8.0\Smart Parking System.AssemblyInfoInputs.cache
+Z:\DEPI\c#\Smart Parking System\obj\Debug\net8.0\Smart Parking System.AssemblyInfo.cs
+Z:\DEPI\c#\Smart Parking System\obj\Debug\net8.0\Smart Parking System.csproj.CoreCompileInputs.cache
+Z:\DEPI\c#\Smart Parking System\obj\Debug\net8.0\Smart Parking System.dll
+Z:\DEPI\c#\Smart Parking System\obj\Debug\net8.0\refint\Smart Parking System.dll
+Z:\DEPI\c#\Smart Parking System\obj\Debug\net8.0\Smart Parking System.pdb
+Z:\DEPI\c#\Smart Parking System\obj\Debug\net8.0\Smart Parking System.genruntimeconfig.cache
+Z:\DEPI\c#\Smart Parking System\obj\Debug\net8.0\ref\Smart Parking System.dll
